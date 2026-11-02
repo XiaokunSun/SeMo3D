@@ -30,13 +30,7 @@
 
 <img src="assets/teaser/teaser.png" alt="SeMo3D unifies 3D generation, editing, and completion, supports multimodal control, and enables agentic interactive 3D modeling." width="100%">
 
-<p>
-    <strong>TL;DR</strong> &nbsp;
-    <strong>One</strong> Unified Model &nbsp; | &nbsp;
-    <strong>Three Tasks</strong> Generation · Editing · Completion &nbsp; | &nbsp;
-    <strong>Three Modalities</strong> Image · Text · Point &nbsp; | &nbsp;
-    <strong>No</strong> Paired Editing · Completion Data
-</p>
+<img src="assets/teaser/tldr.svg" alt="TL;DR" width="100%">
 
 </div>
 
