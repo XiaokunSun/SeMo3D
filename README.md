@@ -22,9 +22,9 @@
     <em>Name origin: <strong>SeMo</strong> = <strong>Se</strong>lective <strong>Mo</strong>deling</em>
 </p>
 
-<!-- Replace the two #todo links with the arXiv and Hugging Face URLs when available. -->
+<!-- Replace the Model button's #todo link with the Hugging Face URL when available. -->
 
-[![Paper](https://img.shields.io/badge/ArXiv-Coming%20soon-355E8B.svg?labelColor=355E8B)](#todo)
+[![Paper](https://img.shields.io/badge/ArXiv-2611.02568-355E8B.svg?labelColor=355E8B)](https://arxiv.org/abs/2611.02568)
 [![Project Page](https://img.shields.io/badge/Project%20Page-SeMo3D-D9864A.svg?labelColor=D9864A)](https://xiaokunsun.github.io/SeMo3D.github.io/)
 [![Hugging Face](https://img.shields.io/badge/Model-Coming%20soon-355E8B.svg?labelColor=355E8B)](#todo)
 
@@ -40,12 +40,15 @@
 
 ## 📰 News
 
+- **[2026-11-03]** Our paper is now available on [arXiv](https://arxiv.org/abs/2611.02568)!
 - **[2026-11-01]** The [project page](https://xiaokunsun.github.io/SeMo3D.github.io/) is live! Explore our results on 3D generation, editing, completion, multimodal control, and agentic 3D modeling.
+
+<a id="todo"></a>
 
 ## 📋 TODO
 
 - ✅ Release the project page.
-- ⬜ Release the paper on arXiv.
+- ✅ Release the paper on arXiv.
 - ⬜ Release model weights on Hugging Face.
 - ⬜ Release the complete inference, training, and evaluation code.
 
@@ -55,11 +58,9 @@ If you find our work helpful for your research, please consider starring this re
 
 ```bibtex
 @misc{sun2026semo3d,
-  title  = {SeMo3D: Unifying 3D Generation, Editing, and Completion via Selective Modeling},
-  author = {Sun, Xiaokun and Yang, Jian and Zhang, Zhenyu},
-  year   = {2026},
-  note   = {arXiv identifier and URL to be added}
+  title         = {SeMo3D: Unifying 3D Generation, Editing, and Completion via Selective Modeling},
+  author        = {Sun, Xiaokun and Yang, Jian and Zhang, Zhenyu},
+  year          = {2026},
+  url           = {https://arxiv.org/abs/2611.02568}
 }
 ```
-
-The citation will be updated with the arXiv identifier and URL when available.
