@@ -40,7 +40,7 @@
 
 ## 📰 News
 
-- **[2026-11-03]** Our paper is now available on [arXiv](https://arxiv.org/abs/2611.02568)!
+- **[2026-11-03]** Our paper is now available on [ArXiv](https://arxiv.org/abs/2611.02568)!
 - **[2026-11-01]** The [project page](https://xiaokunsun.github.io/SeMo3D.github.io/) is live! Explore our results on 3D generation, editing, completion, multimodal control, and agentic 3D modeling.
 
 <a id="todo"></a>
@@ -48,7 +48,7 @@
 ## 📋 TODO
 
 - ✅ Release the project page.
-- ✅ Release the paper on arXiv.
+- ✅ Release the paper on ArXiv.
 - ⬜ Release model weights on Hugging Face.
 - ⬜ Release the complete inference, training, and evaluation code.
 
